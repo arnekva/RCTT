@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: RCTT - Right Click to Target and Trade
+## Notes: Adds Target and Trade to the right-click menu on player names in chat. /rctt for a debug log.
+## Author: Arne
+## Version: 1.0.0
+
+RCTT.lua
